@@ -1,1 +1,16 @@
 "# DOGs" 
+<h1>Introduction</h1>
+So int this model we took a dataset that provides detailed information of 3000 dogs (breeds,age,color,weight,gender).In this project we are willing to explore breed correlations, age and weight correlations, and we are also aiming on build predictive model for canine classifications.
+<h1>EDA and Visualization</h1>
+First thing to build this model we started by getting the breed Distrubition
+
+![image](https://github.com/user-attachments/assets/04f83a96-a0ed-4706-b499-8a0c598ce4fb)
+<p align="center">Fig1 : Breed Distrubition</p>
+
+In the fig 1 , we can see that the Rottweiler is the most existed Breed in our dataset, it is is a breed of domestic dog, regarded as medium-to-large or large. The dogs were known in German as Rottweiler Metzgerhund, meaning Rottweil butchers' dogs, because their main use was to herd livestock and pull carts laden with butchered meat to market.
+
+For the second place we have the french bulldog, it is a French breed of companion dog or toy dog. It appeared in Paris in the mid-nineteenth century, apparently the result of cross-breeding of Toy Bulldogs imported from England and local Parisian ratters.
+
+In the third place we have the cutest dog ever the Pekingese , is a breed of toy dog, originating in China. The breed was favored by royalty of the Chinese Imperial court as a companion dog, and its name refers to the city of Beijing where the Forbidden City is located. The breed has several characteristics and health issues related to its unique appearance.
+
+The Golden retriever and the Beligian malinois are the least existed dogs int the data set
