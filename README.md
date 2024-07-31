@@ -21,3 +21,10 @@ After the breed distrubition, we got the age distrubition.
 
 In the fig 3 we can conclure that in our dataset we have almost 230 a 9 years old dogs,compared to the human age it is 52 yo,almost 225 a 1 years old and almost 218 1 years old dogs,to the human ages it is 15yo, we also have almost 210 14 years old dogs, it 72yo for the human ages
 
+Then we got the weight Distrubiton.
+![image](https://github.com/user-attachments/assets/b7010102-0e27-4e88-80b9-70bc76fd82a2)         
+<p align="center">Fig 4 : Weight dogs distribution</p>
+
+About this chart we can see that in this dataset , the most dogs weight 22kg , almost 73 dog weight 38kg , and 68 dog weight over 40kg.
+We also have over 40 dogs weight almost 55kg and 58kg
+
