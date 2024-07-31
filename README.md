@@ -13,4 +13,11 @@ For the second place we have the french bulldog, it is a French breed of compani
 
 In the third place we have the cutest dog ever the Pekingese , is a breed of toy dog, originating in China. The breed was favored by royalty of the Chinese Imperial court as a companion dog, and its name refers to the city of Beijing where the Forbidden City is located. The breed has several characteristics and health issues related to its unique appearance.
 
-The Golden retriever and the Beligian malinois are the least existed dogs int the data set
+The Golden retriever and the Beligian malinois are the least existed dogs int the dataset.
+
+After the breed distrubition, we got the age distrubition.
+![image](https://github.com/user-attachments/assets/5d01530a-5dea-4019-9c9c-03370a8b0e50)
+<p align="center">Fig2 : Age distrubition</p>
+
+In the fig 3 we can conclure that in our dataset we have almost 230 a 9 years old dogs,compared to the human age it is 52 yo,almost 225 a 1 years old and almost 218 1 years old dogs,to the human ages it is 15yo, we also have almost 210 14 years old dogs, it 72yo for the human ages
+
